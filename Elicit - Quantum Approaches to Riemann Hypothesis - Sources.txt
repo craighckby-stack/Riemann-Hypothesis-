@@ -1,0 +1,19 @@
+﻿M., M. (2023). Quantum Computing and the Riemann Hypothesis.
+
+W., V. D. (2004). Quantum Computing and Zeroes of Zeta Functions.
+
+G., S. (2010). A physics pathway to the Riemann hypothesis.
+
+Y., Z. (2020). Riemann Hypothesis from the Physicist’s Point of View. https://doi.org/10.14738/tmlai.83.8217
+
+Frederick, I. M. (2017). A Schrödinger equation for solving the Bender-Brody-Müller conjecture. https://doi.org/10.1063/1.5012170
+
+Raymond, A., C., P., & K., I. (2016). The search for a Hamiltonian whose Energy Spectrum coincides with the Riemann Zeta Zeroes. https://doi.org/10.1142/S0219887817501092
+
+G., S. (2016). The Riemann Zeros as Spectrum and the Riemann Hypothesis. Symmetry. https://doi.org/10.3390/sym11040494
+
+Ran, H., Ming-Zhong, A., Jinming, C., Yun-Feng, H., Yongjian, H., Chuan‐Feng, L., T., T., C., C., G., S., & G., G. (2019). Identifying the Riemann zeros by periodically driving a single qubit. Physical Review A. https://doi.org/10.1103/PhysRevA.101.043402
+
+M., P., Patrick, S., & Sami, O. (2010). Riemann hypothesis and quantum mechanics. https://doi.org/10.1088/1751-8113/44/14/145203
+
+N. Zayko, Y. (2017). The Proof of the Riemann Hypothesis on a Relativistic Turing Machine. International Journal of Theoretical and Applied Mathematics, 3(6), 219. https://doi.org/10.11648/j.ijtam.20170306.17

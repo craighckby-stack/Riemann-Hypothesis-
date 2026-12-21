@@ -1,0 +1,9 @@
+﻿References. (2019). From Algebraic Structures to Tensors, 281–289. https://doi.org/10.1002/9781119681137.refs
+
+Jespers, E., Kubat, Ł., & Van Antwerpen, A. (2019). The structure monoid and algebra of a non-degenerate set-theoretic solution of the Yang–Baxter equation. Transactions of the American Mathematical Society, 372(10), 7191–7223. https://doi.org/10.1090/tran/7837
+
+Downarowicz, T., & Zhang, G. (2023). Symbolic Extensions of Amenable Group Actions and the Comparison Property. Memoirs of the American Mathematical Society, 281(1390). https://doi.org/10.1090/memo/1390
+
+Doucha, M., & Malicki, M. (2019). Generic representations of countable groups. Transactions of the American Mathematical Society, 372(11), 8249–8277. https://doi.org/10.1090/tran/7932
+
+Duwenig, A., & Emerson, H. (2020). Transversals, duality, and irrational rotation. Transactions of the American Mathematical Society, Series B, 7(8), 254–289. https://doi.org/10.1090/btran/54
